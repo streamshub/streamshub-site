@@ -16,7 +16,7 @@
         "sourceRepository": "console",
         "developmentBranch": "main",
         "docsFolderPath": "docs/sources",
-        "tags":["0.12.6", "0.13.0"]
+        "tags":["0.12.10", "0.14.3", "0.15.0"]
     },
     {
         "name": "Flink SQL Runner",
